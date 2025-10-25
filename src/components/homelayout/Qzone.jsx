@@ -7,9 +7,9 @@ const QZone = () => {
     <div className="bg-base-200 p-3">
       <h2 className="font-bold mb-5">QZone</h2>
       <div className="space-y-5">
-        <img src={swimmingImage} alt="" />
-        <img src={classImage} alt="" />
-        <img src={playImage} alt="" />
+        <img className="w-full" src={swimmingImage} alt="" />
+        <img className="w-full" src={classImage} alt="" />
+        <img className="w-full" src={playImage} alt="" />
       </div>
     </div>
   );
